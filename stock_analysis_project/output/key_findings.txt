@@ -1,0 +1,6 @@
+Best annual return: HDFCBANK.NS (2.5%)
+Highest volatility: INFY.NS (27.4%)
+Best Sharpe ratio: HDFCBANK.NS (-0.19)
+Deepest drawdown: TCS.NS (-53.4%)
+Highest beta: RELIANCE.NS (1.10)
+Nifty 50 annual return over the same period: 6.5%
